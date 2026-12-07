@@ -23,7 +23,7 @@ export default function Footer() {
         { name: "Skills", href: "#skills" },
         { name: "Timeline", href: "#timeline" },
         { name: "Projects", href: "#projects" },
-        { name: "Experience", href: "#experience" },
+        // { name: "Experience", href: "#experience" },
         { name: "Contact", href: "#contact" },
       ],
     },

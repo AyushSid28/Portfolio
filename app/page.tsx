@@ -5,7 +5,7 @@ import Contact from "@/components/contact"
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import Timeline from "@/components/timeline"
-import Experience from "@/components/experience"
+// import Experience from "@/components/experience"
 import HeroWebGL from "@/components/hero"
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
       <Navbar />
       <HeroWebGL />
       <About />
-      <Experience />
+      {/* <Experience /> */}
       <Skills />
       <Projects />
       <Timeline />

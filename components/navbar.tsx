@@ -39,7 +39,7 @@ export default function Navbar() {
     { name: "Skills", href: "#skills" },
     { name: "Timeline", href: "#timeline" },
     { name: "Projects", href: "#projects" },
-    { name: "Experience", href: "#experience" },
+    // { name: "Experience", href: "#experience" },
     { name: "Contact", href: "#contact" },
   ]
 
