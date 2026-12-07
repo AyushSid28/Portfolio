@@ -69,7 +69,7 @@ export default function Hero() {
                 2000,
                 "AI & Agentic Systems Specialist",
                 2000,
-                "Backend Engineer with 2+ years experience",
+                "Built GridLocalizer, KilnDB, and FinShield",
                 2000,
                 "Open to new opportunities",
                 2000,
@@ -117,7 +117,7 @@ export default function Hero() {
             {[
               { label: "Backend Engineer", icon: "⚙️" },
               { label: "AI Systems Specialist", icon: "🧠" },
-              { label: "2+ Years Experience", icon: "💼" },
+              { label: "GridLocalizer · KilnDB · FinShield", icon: "💼" },
               { label: "Open to Opportunities", icon: "🚀" },
             ].map((badge, index) => (
               <motion.div

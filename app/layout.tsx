@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Ayush Siddhant - Backend Engineer & AI Systems Specialist | AyushSid.dev",
   description:
-    "Backend Engineer & AI Systems Specialist with 2+ years experience in Python, FastAPI, LangGraph, and Agentic AI. Building scalable systems and next-generation AI solutions. View projects, experience, and skills.",
+    "Backend Engineer & AI Systems Specialist. Projects include GridLocalizer, KilnDB, FinShield, and TrialSync. Python, FastAPI, LangGraph, and Agentic AI.",
   keywords: [
     "Backend Engineer",
     "AI Systems Specialist", 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   creator: "Ayush Siddhant",
   openGraph: {
     title: "Ayush Siddhant - Backend Engineer & AI Systems Specialist",
-    description: "Backend Engineer & AI Systems Specialist with 2+ years experience in Python, FastAPI, LangGraph, and Agentic AI.",
+    description: "Backend Engineer & AI Systems Specialist. Projects include GridLocalizer, KilnDB, FinShield, and TrialSync.",
     url: "https://ayushsid.dev",
     siteName: "AyushSid.dev",
     type: "website",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ayush Siddhant - Backend Engineer & AI Systems Specialist",
-    description: "Backend Engineer & AI Systems Specialist with 2+ years experience in Python, FastAPI, LangGraph, and Agentic AI.",
+    description: "Backend Engineer & AI Systems Specialist. Projects include GridLocalizer, KilnDB, FinShield, and TrialSync.",
   },
   icons: {
     icon: "/favicon.ico",
